@@ -10,5 +10,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Display welcome message
         run: echo "Hello DevOpsHub! GitHub Actions is working."
+
+      - name: List project files
+        run: ls -la
