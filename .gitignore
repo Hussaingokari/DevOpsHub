@@ -1,0 +1,28 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules
+**/node_modules
+
+# Next.js
+.next
+**/.next
+out
+
+# Logs
+*.log
+npm-debug.log*
+
+# Git
+.git
+
+# Build output
+dist
+build
+coverage
+# Database backup
+devopshub-backup.sql
